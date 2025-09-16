@@ -1,0 +1,61 @@
+:root {
+    --first-card: red;
+    --second-card: blue;
+    --third-card: green;
+    --fourth-card: yellow;
+    --fifth-card: purple;
+    --sixth-card: orange;
+}
+
+main {
+    height: 90vh;
+    max-height: 90vh;
+    padding: 0.5rem;
+    display: grid;
+    gap: 0.5rem;
+}
+
+.grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.scorecard {
+    border-radius: 8px;
+    background-color: var(--first-card);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 8rem;
+    font-weight: bold;
+    color: white;
+}
+
+main .scorecard:nth-child(n + 5) {
+    grid-template-columns: repeat(3, 1fr) !important;
+}
+
+.scorecard:nth-of-type(2) {
+    background-color: var(--second-card);
+}
+.scorecard:nth-of-type(3) {
+    background-color: var(--third-card);
+}
+.scorecard:nth-of-type(4) {
+    background-color: var(--fourth-card);
+    color: black;
+}
+.scorecard:nth-of-type(5) {
+    background-color: var(--fifth-card);
+}
+.scorecard:nth-of-type(6) {
+    background-color: var(--sixth-card);
+}
